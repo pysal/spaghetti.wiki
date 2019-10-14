@@ -1,12 +1,13 @@
+### Intro:
 The [`pysal`](http://pysal.org) submodule `spaghetti` originated from `network` before [`pandas`](https://pandas.pydata.org) had been considered as a dependency in `pysal` and prior to the reorganization that transformed the project from a single monolithic package into [a group of confederated submodules](https://github.com/pysal/pysal/blob/master/MIGRATING.md#porting-your-code) linked with [`libpysal`](https://libpysal.readthedocs.io/en/latest/). Through the new structure submodule maintainers are given the freedom to add external dependencies, a practice that was previously discouraged. 
 
-Potential inclusions as dependencies include:
+### Potential inclusions as dependencies include:
  - [`osmnx`](https://github.com/gboeing/osmnx) — [OpenStreetMap](https://www.openstreetmap.org/#map=4/38.01/-95.84) + [`networkx`](https://networkx.github.io)
  - [`pandana`](https://udst.github.io/pandana/index.html) — `pandas` for network analysis
  - others? feel free to add!
 
 
-Keys:
+### Keys:
  - maintain support for native `pysal` objects/geometries while including the option for serious performance improvements made possible through external libraries
  - simplify and generally refactor code base
  - strengthen ties to `libpysal` where possible to ensure DRY programming
