@@ -1,1 +1,1 @@
-Welcome to the spaghetti wiki!
+Welcome to the `pysal/spaghetti` wiki!
