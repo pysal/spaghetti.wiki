@@ -20,4 +20,5 @@
  * make sure everything passes and creates PyPI release
  * merge upstream PR
  * bump version once more and rebuild docs
- * push docs and tag directly upstream
+ * push commit of docs directly upstream
+ * push tag directly upstream
