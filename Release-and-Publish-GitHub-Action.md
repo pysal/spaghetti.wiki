@@ -1,4 +1,4 @@
-# Release and Publish GitHub Action
+# Setting Up Release and Publish GitHub Action
 
 ## Resources
  * [`pypa/gh-action-pypi-publish`](https://github.com/pypa/gh-action-pypi-publish)
