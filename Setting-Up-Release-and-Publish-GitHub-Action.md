@@ -22,3 +22,7 @@
  * bump version once more and rebuild docs
  * push commit of docs directly upstream
  * push tag directly upstream
+
+## Creating a New Release
+
+* push a tag with `v` prefix directly upstream. Thats it. (Make sure to push the tag directly upstream, otherwise you risk the workflow running on your personal fork, in which a pypi release will be created with the current version number. If that happens, the workflow will fail upstream because pypi will reject a package with the same version number
