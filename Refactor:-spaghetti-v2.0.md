@@ -38,6 +38,8 @@ The [`pysal`](http://pysal.org) submodule `spaghetti` originated from `network` 
   * shortest path calculation is **MUCH** faster with [dijkstra](https://github.com/pysal/spaghetti/blob/ab06908072fd03d4c38cc4fff926cacb608002d2/spaghetti/util.py#L168) from points within a network than from [nearest snapped](https://github.com/pysal/spaghetti/blob/ab06908072fd03d4c38cc4fff926cacb608002d2/spaghetti/network.py#L1634)
   * this will also allow for [multisource dijkstra](https://github.com/pysal/spaghetti/issues/374), which in turn with allow for [network voronoi diagrams](https://github.com/pysal/spaghetti/issues/292)
 
+- ek: the data structure you describe above is basically what pandana uses, and it also implements network node snapping and shortest pathfinding via contraction hierarchies rather than dijkstra (which is what give it such outstanding performance). Might we want to just build on those structures? Once [167](https://github.com/UDST/pandana/pull/167) is merged, it should also make the library more flexible to work with
+
 
 ---------------------------------
 
